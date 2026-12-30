@@ -1,6 +1,6 @@
 # php-wallet
 
-Version: 2.0.0
+Version: 2.0.1
 
 The credentials an application holds — named, typed, checked against their type —, the twin of wexample-wallet
 
